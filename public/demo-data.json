@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "company": "Google",
+    "position": "Software Engineer",
+    "status": "Applied",
+    "applied_date": "2024-10-15",
+    "job_url": "https://careers.google.com/jobs/results/123456",
+    "platform": "LinkedIn",
+    "tags": "Remote work, Competitive salary, Great team culture",
+    "favorite": true,
+    "created_at": "2024-10-15T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "company": "Microsoft",
+    "position": "Product Manager",
+    "status": "Interview",
+    "applied_date": "2024-10-10",
+    "job_url": "https://careers.microsoft.com/us/en/job/123456",
+    "platform": "Company Website",
+    "tags": "Product strategy, User experience, Cross-functional team",
+    "favorite": true,
+    "created_at": "2024-10-10T09:30:00Z"
+  },
+  {
+    "id": 3,
+    "company": "Apple",
+    "position": "iOS Developer",
+    "status": "Applied",
+    "applied_date": "2024-10-12",
+    "job_url": "https://jobs.apple.com/en-us/details/123456",
+    "platform": "Indeed",
+    "tags": "Swift, UIKit, SwiftUI, Mobile development",
+    "favorite": false,
+    "created_at": "2024-10-12T14:20:00Z"
+  },
+  {
+    "id": 4,
+    "company": "Netflix",
+    "position": "Frontend Engineer",
+    "status": "Rejected",
+    "applied_date": "2024-09-28",
+    "job_url": "https://jobs.netflix.com/jobs/123456",
+    "platform": "AngelList",
+    "tags": "React, TypeScript, Streaming platform",
+    "favorite": false,
+    "created_at": "2024-09-28T11:15:00Z"
+  },
+  {
+    "id": 5,
+    "company": "Spotify",
+    "position": "Backend Engineer",
+    "status": "Offer",
+    "applied_date": "2024-09-20",
+    "job_url": "https://jobs.spotify.com/jobs/123456",
+    "platform": "LinkedIn",
+    "tags": "Node.js, Microservices, Music streaming",
+    "favorite": true,
+    "created_at": "2024-09-20T16:45:00Z"
+  },
+  {
+    "id": 6,
+    "company": "Airbnb",
+    "position": "Full Stack Developer",
+    "status": "Interview",
+    "applied_date": "2024-10-05",
+    "job_url": "https://careers.airbnb.com/positions/123456",
+    "platform": "Company Website",
+    "tags": "React, Node.js, Travel industry",
+    "favorite": false,
+    "created_at": "2024-10-05T13:30:00Z"
+  },
+  {
+    "id": 7,
+    "company": "Uber",
+    "position": "Data Scientist",
+    "status": "Applied",
+    "applied_date": "2024-10-18",
+    "job_url": "https://www.uber.com/careers/123456",
+    "platform": "Glassdoor",
+    "tags": "Machine learning, Python, Transportation",
+    "favorite": false,
+    "created_at": "2024-10-18T08:00:00Z"
+  },
+  {
+    "id": 8,
+    "company": "Tesla",
+    "position": "DevOps Engineer",
+    "status": "Accepted",
+    "applied_date": "2024-09-15",
+    "job_url": "https://www.tesla.com/careers/123456",
+    "platform": "LinkedIn",
+    "tags": "AWS, Kubernetes, Electric vehicles",
+    "favorite": true,
+    "created_at": "2024-09-15T12:00:00Z"
+  },
+  {
+    "id": 9,
+    "company": "OpenAI",
+    "position": "AI Research Engineer",
+    "status": "Interview",
+    "applied_date": "2024-10-20",
+    "job_url": "https://openai.com/careers/123456",
+    "platform": "Company Website",
+    "tags": "Machine learning, Deep learning, AI research, Python",
+    "favorite": true,
+    "created_at": "2024-10-20T15:30:00Z"
+  }
+]
